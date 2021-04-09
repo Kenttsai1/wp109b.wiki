@@ -1,6 +1,6 @@
 # 第一週筆記
 
-## Markdown wikipedia
+## [Markdown wikipedia](https://zh.wikipedia.org/wiki/Markdown)
 
 ### Markdown語法
 ```
