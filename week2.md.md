@@ -1,6 +1,6 @@
-* CSS
+# CSS
 
-** CSS Text
+## CSS Text
 ```
 color屬性用於設置文本的顏色。顏色由以下指定：顏色名稱-如“紅色”
 十六進制值-例如“＃ff0000”
@@ -13,7 +13,7 @@ p {
   text-indent: 50px;
 }
 ``` 
-** CSS Link
+## CSS Link
 ```
 link可以跟其他style一起使用
 像是color, font-family, background
@@ -26,7 +26,7 @@ a:hover -用戶將鼠標懸停在鏈接上時的鏈接
 a:active -點擊後的鏈接
 
 ```
-** Table
+## Table
 ```
 HTML列表和CSS列表屬性
 在HTML中，列表主要有兩種類型：
@@ -41,6 +41,7 @@ HTML列表和CSS列表屬性
 * 向列表和列表項添加背景色
 
 ```
+
 
 
 
