@@ -6,6 +6,8 @@ color屬性用於設置文本的顏色。顏色由以下指定：顏色名稱-�
 十六進制值-例如“＃ff0000”
 RGB值-例如“ rgb（255,0,0）”
 查看CSS顏色值以獲取可能的顏色值的完整列表。
+```
+```
 Text Indentation 間距調整
 使用text-indent
 ex:
@@ -13,6 +15,11 @@ p {
   text-indent: 50px;
 }
 ``` 
+對齊
+```
+<p style="text-align:center;">Centered paragraph.</p>
+center,left,right
+```
 ## CSS Link
 ```
 link可以跟其他style一起使用
@@ -39,15 +46,22 @@ HTML列表和CSS列表屬性
 * 為無序列表設置不同的列表項標記
 * 將圖像設置為列表項標記
 * 向列表和列表項添加背景色
-
-Borders
-要在CSS中指定表格邊框，要使用border屬性。
-用<table>，<th>和<td>指定黑色邊框
-
 ```
 
-
-
+### Borders
+```
+要在CSS中指定表格邊框，要使用border屬性。
+用<table>，<th>和<td>指定黑色邊框
+```
+## CSS Forms
+```
+1. 使用該width屬性確定輸入字段的寬度
+2. input[type=text] -僅選擇文本字段
+3.input[type=password] -僅選擇密碼字段
+4.input[type=number] -僅選擇數字字段
+5.使用該padding屬性可在文本字段內添加空間
+6.使用該border屬性更改邊框的大小和顏色，並使用該border-radius屬性添加圓角
+```
 
 
 
