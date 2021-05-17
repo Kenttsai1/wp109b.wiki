@@ -18,7 +18,7 @@ p {
 對齊
 ```
 <p style="text-align:center;">Centered paragraph.</p>
-center,left,right
+三個調整 中左右center,left,right
 ```
 ## CSS Link
 ```
