@@ -39,5 +39,8 @@ JavaScript的語言設計主要受到了Self（一種原型程式設計語言）
 
 ```
 ## == & ===是不同的
+
 ==是值一樣就好 ===值跟型態皆要相等
+
+
 ![](https://github.com/Kenttsai1/wp109b/blob/main/picture/2.png)
