@@ -3,7 +3,7 @@
 [老師網站JS基礎](http://programmermedia.org/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/%E6%9B%B8%E7%B1%8D/JavaScript/%E5%9F%BA%E7%A4%8E/)
 
 
-## [JAVASCRIPT 介紹](https://zh.wikipedia.org/wiki/JavaScript)
+## [JAVASCRIPT 介紹](https://zh.wikipedia.org/wiki/JavaScript) ...wikipedia
 ```
 JavaScript（通常縮寫為JS）是一種進階的、直譯的程式語言[8]。
 
