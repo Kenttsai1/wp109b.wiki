@@ -1,5 +1,6 @@
 # JavaScript 物件與類別
 
+實作在wp
 
 ## ps
 ```
